@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume Ranker</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 8px 16px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    table {
+      margin-top: 20px;
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f4f4f4;
+    }
+
+    .top {
+      background-color: #d4edda; /* highlight top candidate */
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Upload Resume</h2>
+  <input type="file" id="file" />
+  <br />
+  <button onclick="upload()">Upload</button>
+
+  <h2>Rank Candidates</h2>
+  <button onclick="rank()">Rank</button>
+
+  <h2>Results</h2>
+
+  <!-- 🔥 IMPORTANT: use div instead of pre -->
+  <div id="output">No data yet...</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
